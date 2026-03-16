@@ -1,65 +1,137 @@
 import Image from "next/image";
+import RegistrationForm from "./components/RegistrationForm";
+import SpeakersSlider from "./components/SpeakersSlider";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
+    <main className="min-h-screen w-full h-full relative">
+      <header className="bg-[#015695] fixed top-0 w-full z-10">
+        <h1 className="relative text-white text-center text-xl font-semibold py-4">
+          Vegro Developer Festival 2026
+        </h1>
+      </header>
+      <section className="relative pb-12 mt-12">
         <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+          className=" w-full h-125 object-cover object-center fixed"
+          src="/event.jpg"
+          alt="Vegro Developer Festival"
+          width={600}
+          height={400}
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
+
+        <div className="z-1 text-white relative max-w-110 mx-auto text-center h-full flex flex-col gap-8 justify-center min-h-110">
+          <h2 className="relative text-white text-5xl md:text-6xl font-semibold">
+            Gezondheidszorg
+            <br />x Tech
+          </h2>
+          <ul className="text-xl font-semibold">
+            <li>Utrecht</li>
+            <li>12 september 2026</li>
+          </ul>
           <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#register"
+            className="bg-[#e56a54] text-white px-5.5 py-3.75 rounded text-xl font-semibold w-full"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
+            Registreer nu
           </a>
         </div>
-      </main>
-    </div>
+      </section>
+      <section className="bg-[#F1F6FB] py-24 px-8 flex flex-col items-center relative">
+        <Image
+          className="absolute z-1 top-0 -translate-y-full left-0 w-full h-10 md:h-25 overflow-hidden rotate-180"
+          src="/waves.svg"
+          alt=""
+          width={600}
+          height={400}
+        />{" "}
+        <h2
+          className="mb-12 relative text-left md:text-center text-[#005695] text-3xl font-semibold inline-block
+            after:content-['']
+            after:absolute
+            after:-bottom-3
+            after:left-0
+            md:after:left-1/2
+            md:after:-translate-x-1/2
+            after:h-0.75
+            after:w-10
+            after:bg-[#7ec07b]"
+        >
+          Over het Vegro Developer Festival
+        </h2>
+        <div className="flex flex-col md:flex-row w-full gap-8">
+          <div className="md:w-1/2 md:p-8 text-xl">
+            <p className="mb-6">
+              Het Vegro Developer Festival brengt developers, engineers en
+              productbouwers samen rond technologie die impact maakt in de zorg.
+              Ontdek hoe moderne tools en frameworks bijdragen aan betrouwbare,
+              toegankelijke en toekomstbestendige digitale oplossingen.
+            </p>
+            <p>
+              Tijdens het evenement delen experts hun kennis over onderwerpen
+              als frontend development, AI in de zorg en developer experience.
+              Daarnaast is er aandacht voor accessibility en maatschappelijk
+              verantwoord ondernemen (MVO), zodat technologie niet alleen
+              innovatief is, maar ook inclusiever en betekenisvoller wordt.
+            </p>
+          </div>
+          <div className="md:w-1/2 md:p-8">
+              <h3 className="mb-4 text-[#005695] text-xl font-semibold">
+                Onderwerpen
+              </h3>
+            <ul className="text-xl leading-8">
+              <li className="before:content-['✔'] before:text-green-600 before:mr-2 before:inline-block">Frontend engineering</li>
+              <li className="before:content-['✔'] before:text-green-600 before:mr-2 before:inline-block">Accessibility en inclusieve digitale producten</li>
+              <li className="before:content-['✔'] before:text-green-600 before:mr-2 before:inline-block">AI in de zorg</li>
+              <li className="before:content-['✔'] before:text-green-600 before:mr-2 before:inline-block">Technologie met maatschappelijke impact (MVO)</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section className="bg-[linear-gradient(180deg,#015695_70%,#F1F6FB_70%)] py-24 px-8 flex flex-col md:items-center relative">
+        <h2
+          className="mb-12 relative text-left md:text-center text-white text-3xl font-semibold inline-block
+            after:content-['']
+            after:absolute
+            after:-bottom-3
+            after:left-0
+            md:after:left-1/2
+            md:after:-translate-x-1/2
+            after:h-0.75
+            after:w-10
+            after:bg-[#7ec07b]"
+        >
+          De sprekers
+        </h2>
+        <SpeakersSlider />
+      </section>
+      <section
+        id="register"
+        className="bg-[#F1F6FB] pt-12 pb-24 px-8 flex flex-col items-center relative scroll-mt-20"
+      >
+        <h2
+          className="mb-12 relative text-[#005695] text-3xl font-semibold inline-block
+            after:content-['']
+            after:absolute
+            after:-bottom-3
+            after:left-0
+            md:after:left-1/2
+            md:after:-translate-x-1/2
+            after:h-0.75
+            after:w-10
+            after:bg-[#7ec07b]"
+        >
+          Schrijf je in voor het Vegro Developer Festival
+        </h2>
+        <p className="text-xl mb-10">
+          Reserveer nu je plek voor een dag vol inspiratie, leren en netwerken.
+        </p>
+        <RegistrationForm />
+      </section>
+      <footer className="bg-[#015695] w-full z-10">
+        <h2 className="relative text-white text-center text-xl font-semibold py-4">
+          Vegro x Jeanette de Waard
+        </h2>
+      </footer>
+    </main>
   );
 }
