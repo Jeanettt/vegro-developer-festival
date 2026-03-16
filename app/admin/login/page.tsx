@@ -29,7 +29,7 @@ export default function AdminLogin() {
   return (
     <main className="bg-[#F1F6FB] w-full h-full pt-30">
       <div
-        className="max-w-100 mx-auto relative h-80 flex flex-col justify-center
+        className="max-w-100 mx-auto relative h-80 flex flex-col justify-center px-8
           before:content-['']
           before:absolute
           before:bg-white

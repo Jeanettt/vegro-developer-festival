@@ -19,8 +19,8 @@ export default function Home() {
           height={400}
         />
 
-        <div className="z-1 text-white relative max-w-110 mx-auto text-center h-full flex flex-col gap-8 justify-center min-h-110">
-          <h2 className="relative text-white text-5xl md:text-6xl font-semibold">
+        <div className="z-1 text-white relative max-w-110 mx-auto text-center h-full flex flex-col gap-8 justify-center min-h-110  px-8">
+          <h2 className="relative text-white text-4xl md:text-6xl font-semibold">
             Gezondheidszorg
             <br />x Tech
           </h2>
