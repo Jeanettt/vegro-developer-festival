@@ -1,4 +1,5 @@
 import { prisma } from "@/app/lib/prisma";
+import { revalidatePath } from "next/cache";
 
 export async function POST(request: Request) {
   try {
@@ -23,6 +24,8 @@ export async function POST(request: Request) {
       },
     });
 
+    revalidatePath("/admin");
+    
     return Response.json(attendee, { status: 201 });
   } catch (error) {
     console.error(error);

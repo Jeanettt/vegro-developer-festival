@@ -1,5 +1,7 @@
 import { prisma } from "@/app/lib/prisma";
 
+export const dynamic = "force-dynamic";
+
 export default async function AdminPage() {
   const attendees = await prisma.attendee.findMany({
     orderBy: {
